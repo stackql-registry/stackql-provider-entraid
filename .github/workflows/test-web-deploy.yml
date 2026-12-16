@@ -1,0 +1,33 @@
+name: Test deployment
+
+# Builds the site (no deploy) on every pull request raised to
+# stackql-provider, whatever the pull request changes.
+on:
+  pull_request:
+    branches:
+      - stackql-provider
+
+jobs:
+  test-deploy:
+    name: Test deployment
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+
+      # stackql_entraid_provider/website/yarn.lock is committed; the install
+      # below is --frozen-lockfile.
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: yarn
+          cache-dependency-path: stackql_entraid_provider/website/yarn.lock
+
+      - name: Install dependencies
+        run: yarn install --frozen-lockfile
+        working-directory: stackql_entraid_provider/website
+
+      - name: Test build website
+        run: yarn build
+        working-directory: stackql_entraid_provider/website
