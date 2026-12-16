@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage entra_id resources using SQL
+description: "Query, deploy and manage the authentication_windows_hello_for_business_methods_device resource in the entra_id users service using SQL"
 custom_edit_url: null
 image: /img/stackql-entra_id-provider-featured-image.png
 ---

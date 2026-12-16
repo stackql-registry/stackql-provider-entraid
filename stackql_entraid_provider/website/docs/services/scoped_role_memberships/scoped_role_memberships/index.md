@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage entra_id resources using SQL
+description: "Query, deploy and manage the scoped_role_memberships resource in the entra_id scoped_role_memberships service using SQL"
 custom_edit_url: null
 image: /img/stackql-entra_id-provider-featured-image.png
 ---
