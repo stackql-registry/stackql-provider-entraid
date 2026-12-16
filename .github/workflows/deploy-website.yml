@@ -25,6 +25,10 @@ jobs:
         working-directory: stackql_entraid_provider/website
     steps:
       - uses: actions/checkout@v6
+        with:
+          # full history: each page's dateModified (structured data) and
+          # "Last updated" date come from its last commit
+          fetch-depth: 0
 
       - uses: actions/setup-node@v6
         with:

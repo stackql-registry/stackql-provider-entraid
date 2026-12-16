@@ -16,6 +16,7 @@ description: Query, deploy and manage Microsoft Entra ID resources using SQL
 custom_edit_url: null
 image: /img/stackql-entra_id-provider-featured-image.png
 id: 'provider-intro'
+softwareApplication: true
 ---
 
 import CopyableCode from '@site/src/components/CopyableCode/CopyableCode';
