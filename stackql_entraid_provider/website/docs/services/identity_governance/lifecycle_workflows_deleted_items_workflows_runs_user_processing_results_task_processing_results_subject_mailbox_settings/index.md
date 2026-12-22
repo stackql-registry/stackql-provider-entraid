@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage entra_id resources using SQL
+description: "Query, deploy and manage the lifecycle_workflows_deleted_items_workflows_runs_user_processing_results_task_processing_results_subject_mailbox_settings resource in the entra_id identity_governance service using SQL"
 custom_edit_url: null
 image: /img/stackql-entra_id-provider-featured-image.png
 ---

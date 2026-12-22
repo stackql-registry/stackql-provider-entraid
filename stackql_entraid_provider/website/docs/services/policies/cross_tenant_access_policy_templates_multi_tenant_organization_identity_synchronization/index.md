@@ -9,7 +9,7 @@ keywords:
   - infrastructure-as-code
   - configuration-as-data
   - cloud inventory
-description: Query, deploy and manage entra_id resources using SQL
+description: "Query, deploy and manage the cross_tenant_access_policy_templates_multi_tenant_organization_identity_synchronization resource in the entra_id policies service using SQL"
 custom_edit_url: null
 image: /img/stackql-entra_id-provider-featured-image.png
 ---
